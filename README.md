@@ -1,4 +1,4 @@
-:::writing{variant="document" id="62841"}
+
 # 🛍️ E-Commerce Customer Segmentation
 
 ## 📌 Project Overview
